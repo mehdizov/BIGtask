@@ -62,16 +62,16 @@ Faire appeler par `bigtask` d'autres skills spécialisés au bon moment (design 
 Prérequis : [Claude Code](https://claude.com/claude-code).
 
 ```bash
-git clone https://github.com/<vous>/bigtask.git
-cp -r bigtask/skills/bigtask ~/.claude/skills/
-cp bigtask/agents/*.md ~/.claude/agents/
+git clone https://github.com/mehdizov/BIGtask.git
+cp -r BIGtask/skills/bigtask ~/.claude/skills/
+cp BIGtask/agents/*.md ~/.claude/agents/
 ```
 
 Sous Windows (PowerShell) :
 
 ```powershell
-Copy-Item -Recurse bigtask\skills\bigtask $HOME\.claude\skills\
-Copy-Item bigtask\agents\*.md $HOME\.claude\agents\
+Copy-Item -Recurse BIGtask\skills\bigtask $HOME\.claude\skills\
+Copy-Item BIGtask\agents\*.md $HOME\.claude\agents\
 ```
 
 Puis, dans un projet :
