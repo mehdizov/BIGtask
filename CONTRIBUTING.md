@@ -10,7 +10,7 @@ Suivre [benchmarks/README.md](benchmarks/README.md#rejouer-le-banc). Règles pou
 - Le run ne doit **jamais** voir `benchmarks/bench2/grader/` (préparer le run hors du repo).
 - Au moins **2 runs par version**.
 - Notation avec des ports espacés d'au moins 2 entre deux notations.
-- Ouvrir une issue « Résultats » avec : version, modèle(s), note /75, tokens (`METRICS.csv`), durée, OS, et toute anomalie.
+- Ouvrir une issue « Résultats » avec : version, modèle(s), note /75, coût ou tokens (session principale et sous-agents séparés), durée, OS, et toute anomalie.
 
 ## 2. Proposer un banc plus poussé
 
@@ -25,7 +25,7 @@ Un banc = un projet de départ + une demande + des réponses d'utilisateur simul
 
 - Une variante = un dossier `versions/v2x/` avec `name: bigtask-v2x` dans le frontmatter.
 - Joindre les résultats sur au moins un banc (2 runs) dans la PR.
-- Une variante ne remplace `skills/bigtask/` que si elle fait au moins aussi bien en note **et** en tokens.
+- Une variante ne remplace `skills/bigtask/` que si elle fait au moins aussi bien en note **et** en coût total (session principale comprise).
 
 ## Règles de sécurité des bancs
 
